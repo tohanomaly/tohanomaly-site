@@ -1,0 +1,36 @@
+{
+  "dependencies": {
+    "clsx": "^2.1.1",
+    "lucide-react": "^0.469.0",
+    "next": "^15.1.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "tailwind-merge": "^2.6.0"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "^3.3.7",
+    "@sparticuz/chromium": "^158.0.1",
+    "@tailwindcss/postcss": "^4.0.0",
+    "@types/node": "^22.10.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "bun-types": "^1.5.0",
+    "eslint": "^9.17.0",
+    "eslint-config-next": "^15.1.0",
+    "playwright-core": "^1.66.1",
+    "tailwindcss": "^4.0.0",
+    "typescript": "^5.7.0"
+  },
+  "name": "tohanomaly-site",
+  "private": true,
+  "scripts": {
+    "build": "next build",
+    "check": "bun run typecheck && bun run lint && bun test tests/ && bun run build",
+    "dev": "next dev",
+    "lint": "eslint .",
+    "start": "next start",
+    "test": "bun test tests/",
+    "typecheck": "tsc --noEmit"
+  },
+  "version": "2.0.0"
+}
