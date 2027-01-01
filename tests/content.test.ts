@@ -32,3 +32,14 @@ describe("catalogue integrity", () => {
     expect(services.map((s) => s.price)).toEqual([35, 79, 149]);
   });
 });
+
+describe("brand separation (2027-01-01)", () => {
+  test("site chrome/titles read Mahir Alam — Automation, no entertainment brand", async () => {
+    const files = ["../app/layout.tsx", "../app/products/page.tsx", "../app/services/page.tsx"];
+    for (const f of files) {
+      const text = await Bun.file(new URL(f, import.meta.url)).text();
+      expect(text.toLowerCase()).not.toContain("tohanomaly");
+      expect(text).toContain("Mahir Alam — Automation");
+    }
+  });
+});

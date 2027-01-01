@@ -1,4 +1,6 @@
-# Tohanomaly — Automation Products & Services
+# Mahir Alam — Automation: Products & Services
+
+> Brand separation (2027-01-01): site copy is the automation business (Mahir Alam) only. `tohanomaly.pages.dev` / repo / email below are infrastructure, not branding. No Tohanomaly entertainment/channel references in site copy.
 
 Professional storefront + services site for n8n automation products
 (Instant Lead Alerts, AI Content Pipeline, FAQ Bot) and done-for-you

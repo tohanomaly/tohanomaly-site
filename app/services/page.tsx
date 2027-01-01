@@ -6,7 +6,7 @@ import { Faq } from "@/components/sections/faq";
 import { CONTACT_EMAIL, services } from "@/lib/products";
 
 export const metadata: Metadata = {
-  title: "Installed for you — Tohanomaly automation setup service",
+  title: "Installed for you — Mahir Alam — Automation setup service",
   description: "Done-for-you n8n automation setup: fixed price from $35, connected to your accounts, tested with you, 14-day fix warranty.",
 };
 

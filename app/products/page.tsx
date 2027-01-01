@@ -7,7 +7,7 @@ import { Faq } from "@/components/sections/faq";
 import { bundle, products, waitlistHref } from "@/lib/products";
 
 export const metadata: Metadata = {
-  title: "Products — Tohanomaly n8n workflows",
+  title: "Products — Mahir Alam — Automation (n8n workflows)",
   description: "Instant Lead Alerts $29, Content Pipeline $29, FAQ Bot $19, Complete Bundle $49. One-time price, setup guide, 30-day setup support, 14-day fix-or-refund.",
 };
 

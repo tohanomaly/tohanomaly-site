@@ -6,7 +6,7 @@ import { CONTACT_EMAIL, waitlistHref } from "@/lib/products";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Tohanomaly — n8n automations that answer, alert and draft for you",
+  title: "Mahir Alam — Automation: n8n automations that answer, alert and draft for you",
   description: "Ready-to-install n8n workflows for small businesses: instant lead alerts, content pipeline, FAQ bot with human escalation. One-time price, setup guide and 30-day setup support included.",
 };
 
@@ -18,7 +18,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-4 sm:px-6">
             <Link href="/" className="flex items-center gap-2 font-bold tracking-tight">
               <span className="grid size-8 place-items-center rounded-lg bg-emerald-400 text-zinc-950"><Zap className="size-5" aria-hidden /></span>
-              Tohanomaly
+              Mahir Alam — Automation
             </Link>
             <nav className="hidden items-center gap-6 text-sm text-zinc-300 sm:flex" aria-label="Main">
               <Link className="hover:text-white" href="/products/">Products</Link>
@@ -35,7 +35,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <footer className="border-t border-zinc-800">
           <div className="mx-auto grid max-w-6xl gap-8 px-4 py-12 text-sm text-zinc-400 sm:grid-cols-3 sm:px-6">
             <div>
-              <p className="font-bold text-zinc-100">Tohanomaly</p>
+              <p className="font-bold text-zinc-100">Mahir Alam — Automation</p>
               <p className="mt-2">Small automations that save real hours. Built with n8n, tested before they ship.</p>
             </div>
             <div>
@@ -51,7 +51,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               <p className="mt-2">One-business licence. 14-day fix-or-refund on defective or misdescribed files.</p>
             </div>
           </div>
-          <p className="border-t border-zinc-900 py-4 text-center text-xs text-zinc-500">© 2026 Tohanomaly. Not affiliated with n8n, Telegram, or Google.</p>
+          <p className="border-t border-zinc-900 py-4 text-center text-xs text-zinc-500">© 2027 Mahir Alam — Automation. Not affiliated with n8n, Telegram, or Google.</p>
         </footer>
       </body>
     </html>
